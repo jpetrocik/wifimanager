@@ -4,6 +4,7 @@
 .piolibdeps/
 
 # VSCode (if using PlatformIO with VSCode)
+.vscode/
 .vscode/c_cpp_properties.json
 .vscode/launch.json
 .vscode/settings.json
